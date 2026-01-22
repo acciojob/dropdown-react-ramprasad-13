@@ -1,4 +1,5 @@
 import React, { useState,useReducer } from "react";
+import DisplayStates from "./DisplayStates";
 import "./../styles/App.css";
 
 
@@ -143,7 +144,7 @@ function App()
 	// Do not alter/remove main div
 	return (
 	<div id="main">
-		
+		<DisplayStates states ={states} />
 	</div>
 	);
 }
