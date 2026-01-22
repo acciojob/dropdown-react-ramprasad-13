@@ -45,7 +45,7 @@ function DisplayStates({ states }) {
           ))}
         </select>
         
-        <div id="state-name">
+        <div id="state-title">
             <strong>Selected State:</strong> {currentState.name}
         </div>
         <div id="state-description">
